@@ -1,0 +1,16 @@
+Power:
+Ideally less then 25W totall power draw.(at 12V)
+Ideally 20,000mAh battery providing around 8h of up time.(most likely custom)
+Hot swap batteries, under discharge protection, charge sharing protection. (e.g bat1 can't charge bat2 and the other way)
+Ability to charge the batteries using usb-C (Ideally max 100W Charge power (20V 5A))
+2 lcd displays on the sides of the face
+
+Brain: 
+esp-32 for a in paw controller
+raspberry pi zero for a live voice changer (only voice presents or light modulation,
+live vocaloid software is to hardware demanding) 
+between 1-2 esp32 for controlling the displays 
+raspberry pi zero as the central face controller
+
+Display:
+The ability to display a Blue screen, Bad apple, etc.
